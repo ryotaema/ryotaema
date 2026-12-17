@@ -30,22 +30,6 @@ class Ryotaema:
     main_stack  = ["Python", "C++", "YOLO"]
 ```
 
-<br>
-
-## 🛠️ 技術スタック
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,cpp,ros,c,matlab,pytorch,opencv,docker,ubuntu,aws,git,github&theme=dark&perline=12" />
-<br>
-<img src="https://img.shields.io/badge/YOLO-0D1117?style=for-the-badge&logo=yolo&logoColor=A5D8FF&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Open3D-0D1117?style=for-the-badge&logoColor=A5D8FF&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/SAM-0D1117?style=for-the-badge&logo=meta&logoColor=A5D8FF&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/MoveIt_2-0D1117?style=for-the-badge&logo=ros&logoColor=A5D8FF&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/UR5e-0D1117?style=for-the-badge&logoColor=A5D8FF&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/RGB--D_カメラ_(RealSense_%2F_ZED_%2F_Vzense)-0D1117?style=for-the-badge&logoColor=A5D8FF&labelColor=0D1117" />
-
-</div>
 
 <br>
 
